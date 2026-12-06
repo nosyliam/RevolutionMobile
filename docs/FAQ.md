@@ -54,7 +54,11 @@ It joins Bee Swarm Simulator, claims a hive, walks to your field, places your sp
 
 ### Does it do quests, planters or bug runs?
 
-Not yet. Revolution Mobile is in beta, and those are what we're working on next. For now it gathers, makes honey and collects dispensers, passes and boosters.
+It does bug runs: it kills Ladybugs, Rhino Beetles, Mantises, Spiders, Scorpions and Werewolves and collects their loot. Quests and planters aren't in yet. Revolution Mobile is in beta, and those are what we're working on next.
+
+### Can I find a group for Puff Runs or Sprout Parties?
+
+Yes. The **Groups** tab lists the groups on beeswarm.live, plus macro servers and private servers, and you can host your own. Joining sends Roblox to the group's server, and **Start Macro** joins the group you're in. A Puff Run's host picks its fields, and joining claims one of them.
 
 ### Which fields can it gather in?
 
@@ -100,7 +104,7 @@ No. The macro doesn't modify Roblox, inject anything into the game or read its m
 
 ### What does the app send?
 
-It checks your sign-in and looks for updates. It also sends crash reports and diagnostics to Revolution so bugs can be found and fixed: the app's log, your phone model, your Android version and what step the macro was on. It doesn't hold your password, and there are no ads. You can turn crash reports off under **Settings › Help**.
+It checks your sign-in and looks for updates. If you use Group Finder, the groups you host or join are listed on beeswarm.live, and your group profile is shown to hosts when you join. It also sends crash reports and diagnostics to Revolution so bugs can be found and fixed: the app's log, your phone model, your Android version and what step the macro was on. It doesn't hold your password, and there are no ads. You can turn crash reports off under **Settings › Help**.
 
 ### How do I remove it?
 

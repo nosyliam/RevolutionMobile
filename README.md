@@ -37,13 +37,16 @@ Tap **Start Macro** and it opens Bee Swarm Simulator, joins your server and clai
 
 - 17 fields and 15 patterns, with up to 3 fields in a rotation
 - Rejoins and claims a hive again if Roblox disconnects
-- Blueberry, Strawberry and Coconut dispensers, Wealth Clock, Ant Pass, Robo Pass, Honey Storm and the field boosters
+- Bug runs, the Mondo Buff, and hotbar items used while gathering, when your bag is full or at the hive
+- Blueberry, Strawberry, Coconut, Glue and Beesmas dispensers, Wealth Clock, Ant Pass, Robo Pass, Honey Storm and the field boosters
+- Group Finder: find or host Puff Runs, Sprout Parties and other groups from beeswarm.live, and join them from the app
+- Boost, for when you play yourself: an auto clicker, hotbar items on rules you set, and buff timers
 - Presets you can switch from inside the game, including the ones you made in Revolution Macro on PC
 - Private servers, with a public server as the fallback
-- Honey per hour and buff graphs for this session, today and the last 7 days
+- Honey per hour and buff graphs for this session, today and the last 7 days, and Discord alerts with screenshots
 - Heat breaks: it closes the game when your phone runs hot and rejoins once it cools
 
-Revolution Mobile is in beta, and we work on it every day. Next up: bug runs, quests and planters. We've spent the last two years building macros for PC, and we're excited to bring over the features you love.
+Revolution Mobile is in beta, and we work on it every day. Next up: quests and planters. We've spent the last two years building macros for PC, and we're excited to bring over the features you love.
 
 ## Set it up
 

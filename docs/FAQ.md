@@ -54,7 +54,11 @@ It joins Bee Swarm Simulator, claims a hive, walks to your field, places your sp
 
 ### Does it do quests, planters or bug runs?
 
-It does bug runs: it kills Ladybugs, Rhino Beetles, Mantises, Spiders, Scorpions and Werewolves and collects their loot. Quests and planters aren't in yet. Revolution Mobile is in beta, and those are what we're working on next.
+All three.
+
+- **Quests:** pick from Polar Bear, Black Bear, Brown Bear, Riley Bee, Bucko Bee and Honey Bee. The macro takes their quests, gathers what they ask for and turns them in.
+- **Planters:** pick your planters and let the macro choose the fields by nectar, or set each planter's fields and harvest time yourself.
+- **Bug runs:** it kills Ladybugs, Rhino Beetles, Mantises, Spiders, Scorpions and Werewolves and collects their loot.
 
 ### Can I find a group for Puff Runs or Sprout Parties?
 
@@ -104,7 +108,9 @@ No. The macro doesn't modify Roblox, inject anything into the game or read its m
 
 ### What does the app send?
 
-It checks your sign-in and looks for updates. If you use Group Finder, the groups you host or join are listed on beeswarm.live, and your group profile is shown to hosts when you join. It also sends crash reports and diagnostics to Revolution so bugs can be found and fixed: the app's log, your phone model, your Android version and what step the macro was on. It doesn't hold your password, and there are no ads. You can turn crash reports off under **Settings › Help**.
+It checks your sign-in and looks for updates. If you use Group Finder, the groups you host or join are listed on beeswarm.live, and your group profile is shown to hosts when you join. Your honey stats go to your dashboard.
+
+The app also asks whether you want to share diagnostics, which help us find and fix bugs. If you choose **Share**, it sends the app's log, your phone model, your Android version, what step the macro was on and, for some players, screenshots of Roblox. Those can show other players' names and chat. If you choose **Don't share**, none of that is sent. You can change your mind under **Settings › Help**.
 
 ### How do I remove it?
 

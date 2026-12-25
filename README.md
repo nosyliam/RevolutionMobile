@@ -25,7 +25,7 @@ A lot of you have been asking for a way to macro without a PC. We know how frust
 
 **[Get the latest APK from Releases](https://github.com/nosyliam/RevolutionMobile/releases/latest)** and open it on your phone.
 
-You need an Android phone or tablet on Android 11 or newer, Wi-Fi, and a Discord or Patreon account to sign in with. iPhones, emulators and cloud phones aren't supported.
+You need an Android phone or tablet on Android 11 or newer, 64-bit, Wi-Fi, and a Discord or Patreon account to sign in with. If Android says the app isn't compatible, your phone is 32-bit and can't run it. iPhones, emulators and cloud phones aren't supported.
 
 ## What it does
 
@@ -38,7 +38,10 @@ Tap **Start Macro** and it opens Bee Swarm Simulator, joins your server and clai
 - 17 fields and 15 patterns, with up to 3 fields in a rotation
 - Rejoins and claims a hive again if Roblox disconnects
 - Bug runs, the Mondo Buff, and hotbar items used while gathering, when your bag is full or at the hive
+- Quests: takes them from the bears and bees you pick, gathers what they ask for and turns them in
+- Planters: places and harvests the ones you pick, by nectar or in an order you set
 - Blueberry, Strawberry, Coconut, Glue and Beesmas dispensers, Wealth Clock, Ant Pass, Robo Pass, Honey Storm and the field boosters
+- Sticker Stack, Sticker Printer, Wind Shrine and badges
 - Group Finder: find or host Puff Runs, Sprout Parties and other groups from beeswarm.live, and join them from the app
 - Boost, for when you play yourself: an auto clicker, hotbar items on rules you set, and buff timers
 - Presets you can switch from inside the game, including the ones you made in Revolution Macro on PC
@@ -46,7 +49,7 @@ Tap **Start Macro** and it opens Bee Swarm Simulator, joins your server and clai
 - Honey per hour and buff graphs for this session, today and the last 7 days, and Discord alerts with screenshots
 - Heat breaks: it closes the game when your phone runs hot and rejoins once it cools
 
-Revolution Mobile is in beta, and we work on it every day. Next up: quests and planters. We've spent the last two years building macros for PC, and we're excited to bring over the features you love.
+Revolution Mobile is in beta, and we work on it every day. We've spent the last two years building macros for PC, and we're excited to bring over the features you love.
 
 ## Set it up
 
@@ -113,7 +116,7 @@ The [FAQ](docs/FAQ.md) has the rest.
 | What you see | What to do |
 |---|---|
 | **Wireless debugging is off** | It turns off after a restart or a Wi-Fi change. Turn it on again in Developer options. |
-| Your character curves into the wrong field | Open the panel, tap **More**, then **Fix Camera**. Then check **Move speed** under **Settings › Hive and gear**. |
+| Your character curves into the wrong field | Update the app first: **Settings › About Revolution Mobile**. If it still happens, open the panel, tap **More**, then **Fix Camera**, and check **Move speed** under **Settings › Hive and gear**. |
 | The floating controls don't show | Follow the **Allow floating controls** card on the **Control** tab. |
 | Setup won't finish on a Xiaomi, Redmi or POCO phone | Turn on **USB debugging (Security settings)** in Developer options. |
 

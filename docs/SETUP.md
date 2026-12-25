@@ -8,7 +8,7 @@ Getting a Bee Swarm Simulator macro to work on Android takes a few more taps tha
 
 ## Before you start
 
-- Your phone or tablet runs **Android 11 or newer**.
+- Your phone or tablet runs **Android 11 or newer** and is 64-bit. If Android says the app isn't compatible, your phone is 32-bit and can't run it.
 - You're on **Wi-Fi**. Wireless debugging doesn't work on mobile data or a hotspot.
 - **Roblox** is installed and you've played Bee Swarm Simulator on this phone at least once.
 - You have a Discord or Patreon account to sign in with.

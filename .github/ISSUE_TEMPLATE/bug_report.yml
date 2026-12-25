@@ -18,7 +18,32 @@ body:
     attributes:
       label: Revolution Mobile version
       description: Settings › About Revolution Mobile
-      placeholder: 0.2.4
+      placeholder: 0.5.0
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Phone
+        - Tablet
+        - Cloud phone
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Roblox language
+      options:
+        - English
+        - Spanish
+        - Portuguese
+        - Vietnamese
+        - Indonesian
+        - Thai
+        - Filipino
+        - Another language
     validations:
       required: true
   - type: textarea
